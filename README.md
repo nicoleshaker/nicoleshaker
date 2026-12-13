@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @nicoleshaker
 - 👀 I’m interested in working within the intersection of coding and journalism. 
-- 🌱 I am primarily a Python, Java, and C++ coder. I also have ample experience with HTML, CSS, and JavaScript.  
+- 🌱 I am primarily a Python, Java and C++ coder. I also have ample experience with HTML, CSS and JavaScript.  
 - 💞️ I’m currently working in tech operations at a broadcast news station.  
 - 📫 How to reach me: nicoleshaker@icloud.com
 
